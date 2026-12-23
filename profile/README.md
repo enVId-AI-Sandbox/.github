@@ -21,7 +21,7 @@
   For me, I have a lot of ideas for projects that I either don't have the time to actually do, or want to iterate through quickly to see what is possible. Most of these projects exist because I had a need personally, and this was the fastest way to iterate and patch something up, so understand if you are using any of the projects on this organization, it probably isn't getting support if I no longer need it.
 </p>
 <p>
-  My hope with this org isn't to play off AI code as my own, it's to show what projects are possible with AI use, and to put out code that I use personally since I find value in open-source projects. As such, everything in this org is either in the GPL License or MIT License.
+  I want to show what projects are possible with or without AI use, and to put out code that I use personally since I find value in open-source projects. As such, everything in this org is either in the GPL License or MIT License.
 </p>
 
 <u><h3>What is your development process?</h3></u>
@@ -40,4 +40,4 @@
 <p>
   Ultimately, my hope for doing this is that many of these projects can be rewritten by a person that understands way more about coding in these languages than I do, and are willing to put the weeks and months into rewriting these better than I have.
 </p>
-<p>If you want real projects written by me only, without the use of generative AI, check out my GitHub page <a href="https://github.com/enVId-tech" target="_blank">here</a>.</p>
+<p>If you want real projects written by me only, without the use of generative AI, check out my GitHub page <a href="https://github.com/enVId-tech" target="_blank">here</a> and the other orgs I'm in!</p>
